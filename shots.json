@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover.jpg", "query": "?pose=cover" },
+  { "name": "2-map.jpg", "query": "?pose=map" },
+  { "name": "3-town.jpg", "query": "?pose=town" },
+  { "name": "4-vista.jpg", "query": "?pose=vista" }
+]
